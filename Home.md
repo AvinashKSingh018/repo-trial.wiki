@@ -28,3 +28,6 @@ _This is text in Italic_
 > This is used to make a Note and distinguish the text.
 >> This is used to make a Note and distinguish the text.
 
+|heading 1|heading 2|heading 3|
+|---|---|---|
+|Col 1|Col 2|Col 3|
